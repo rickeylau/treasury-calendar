@@ -1,5 +1,5 @@
 {
-  "stamp": "20261119T165111Z",
+  "stamp": "20261124T163010Z",
   "events": [
     {
       "date": "2026-10-19",
@@ -581,16 +581,22 @@
       "label": "17-Week Bill",
       "issue": "2026-12-01",
       "maturity": "2027-03-30",
-      "clock": null,
-      "source": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf"
+      "clock": "11:30",
+      "source": "https://www.treasurydirect.gov/auctions/auction-announcements/",
+      "cusip": "912797XK8",
+      "amount": "75000000000",
+      "confirmed": true
     },
     {
       "date": "2026-11-25",
       "label": "4-Week Bill",
       "issue": "2026-12-01",
       "maturity": "2026-12-29",
-      "clock": null,
-      "source": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf"
+      "clock": "10:00",
+      "source": "https://www.treasurydirect.gov/auctions/auction-announcements/",
+      "cusip": "912797WH6",
+      "amount": "105000000000",
+      "confirmed": true
     },
     {
       "date": "2026-11-25",
@@ -608,8 +614,11 @@
       "label": "8-Week Bill",
       "issue": "2026-12-01",
       "maturity": "2027-01-26",
-      "clock": null,
-      "source": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf"
+      "clock": "10:00",
+      "source": "https://www.treasurydirect.gov/auctions/auction-announcements/",
+      "cusip": "912797WR4",
+      "amount": "100000000000",
+      "confirmed": true
     },
     {
       "date": "2026-11-30",
