@@ -1,5 +1,5 @@
 {
-  "stamp": "20261217T052103Z",
+  "stamp": "20261217T165755Z",
   "events": [
     {
       "date": "2026-10-19",
@@ -834,40 +834,55 @@
       "label": "13-Week Bill",
       "issue": "2026-12-24",
       "maturity": "2027-03-25",
-      "clock": null,
-      "source": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf"
+      "clock": "11:30",
+      "source": "https://www.treasurydirect.gov/auctions/auction-announcements/",
+      "cusip": "912797WL7",
+      "amount": "95000000000",
+      "confirmed": true
     },
     {
       "date": "2026-12-21",
       "label": "26-Week Bill",
       "issue": "2026-12-24",
       "maturity": "2027-06-24",
-      "clock": null,
-      "source": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf"
+      "clock": "11:30",
+      "source": "https://www.treasurydirect.gov/auctions/auction-announcements/",
+      "cusip": "912797XN2",
+      "amount": "82000000000",
+      "confirmed": true
     },
     {
       "date": "2026-12-22",
       "label": "20-Year Bond",
       "issue": "2026-12-28",
       "maturity": "2046-11-15",
-      "clock": null,
-      "source": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf"
+      "clock": "13:00",
+      "source": "https://www.treasurydirect.gov/auctions/auction-announcements/",
+      "cusip": "912810UZ9",
+      "amount": "13000000000",
+      "confirmed": true
     },
     {
       "date": "2026-12-22",
       "label": "52-Week Bill",
       "issue": "2026-12-24",
       "maturity": "2027-12-23",
-      "clock": null,
-      "source": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf"
+      "clock": "11:30",
+      "source": "https://www.treasurydirect.gov/auctions/auction-announcements/",
+      "cusip": "912797XL6",
+      "amount": "54000000000",
+      "confirmed": true
     },
     {
       "date": "2026-12-22",
       "label": "6-Week Bill",
       "issue": "2026-12-24",
       "maturity": "2027-02-04",
-      "clock": null,
-      "source": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf"
+      "clock": "11:30",
+      "source": "https://www.treasurydirect.gov/auctions/auction-announcements/",
+      "cusip": "912797VV6",
+      "amount": "90000000000",
+      "confirmed": true
     },
     {
       "date": "2026-12-23",
@@ -882,16 +897,22 @@
       "label": "2-Year Frn",
       "issue": "2026-12-28",
       "maturity": "2028-10-31",
-      "clock": null,
-      "source": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf"
+      "clock": "11:30",
+      "source": "https://www.treasurydirect.gov/auctions/auction-announcements/",
+      "cusip": "91282CRS2",
+      "amount": "28000000000",
+      "confirmed": true
     },
     {
       "date": "2026-12-23",
       "label": "5-Year Tips",
       "issue": "2026-12-31",
       "maturity": "2031-10-15",
-      "clock": null,
-      "source": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf"
+      "clock": "13:00",
+      "source": "https://www.treasurydirect.gov/auctions/auction-announcements/",
+      "cusip": "91282CRR4",
+      "amount": "24000000000",
+      "confirmed": true
     },
     {
       "date": "2026-12-24",
