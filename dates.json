@@ -1,5 +1,5 @@
 {
-  "stamp": "20261217T165755Z",
+  "stamp": "20261218T055125Z",
   "events": [
     {
       "date": "2026-10-19",
@@ -407,8 +407,6 @@
       "maturity": "2026-12-31",
       "clock": "11:30",
       "source": "https://www.treasurydirect.gov/auctions/auction-announcements/",
-      "cusip": "912797VJ3",
-      "amount": "100000000000",
       "confirmed": true
     },
     {
