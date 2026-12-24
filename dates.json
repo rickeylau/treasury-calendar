@@ -1,5 +1,5 @@
 {
-  "stamp": "20261223T181554Z",
+  "stamp": "20261224T105801Z",
   "events": [
     {
       "date": "2026-10-19",
@@ -472,8 +472,6 @@
       "maturity": "2027-02-25",
       "clock": "11:30",
       "source": "https://www.treasurydirect.gov/auctions/auction-announcements/",
-      "cusip": "912797WC7",
-      "amount": "95000000000",
       "confirmed": true
     },
     {
@@ -483,8 +481,6 @@
       "maturity": "2028-11-30",
       "clock": "13:00",
       "source": "https://www.treasurydirect.gov/auctions/auction-announcements/",
-      "cusip": "91282CRY9",
-      "amount": "69000000000",
       "confirmed": true
     },
     {
@@ -494,8 +490,6 @@
       "maturity": "2027-05-27",
       "clock": "11:30",
       "source": "https://www.treasurydirect.gov/auctions/auction-announcements/",
-      "cusip": "912797XE2",
-      "amount": "82000000000",
       "confirmed": true
     },
     {
