@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-12-16T04:31:24+00:00",
+  "checked_at_utc": "2027-01-01T17:40:45+00:00",
   "calendar_url": "https://raw.githubusercontent.com/rickeylau/treasury-calendar/main/treasury.ics",
-  "sha256": "9c7cc36770e297d7b0363ed63eba47408e8eb0e7ee21888f18747f0fab64581e",
+  "sha256": "878d72af9b4cf7eec3dacebcc22a8364ca96b8f4857048968298e24c613f29a1",
   "event_count": 244,
   "unique_uid_count": 244,
-  "events_today_or_later": 169,
+  "events_today_or_later": 147,
   "first_event_date": "2026-10-19",
   "last_event_date": "2027-05-04",
   "status": "ok",
